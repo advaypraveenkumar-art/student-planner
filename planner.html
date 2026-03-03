@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadDay()">
+
+<header>
+  <h2>Daily Planner</h2>
+  <nav>
+    <a href="index.html">Home</a> | 
+    <a href="weekly.html">Weekly Overview</a>
+  </nav>
+</header>
+
+<section>
+  <h3>Wake & Sleep Times</h3>
+  <label>Wake Time: <input type="time" id="wakeTime"></label>
+  <label>Sleep Time: <input type="time" id="sleepTime"></label>
+  <button onclick="saveWakeSleep()">Save Times</button>
+</section>
+
+<section>
+  <h3>Add Activity</h3>
+  <input type="text" id="activityTitle" placeholder="Activity Title">
+  <select id="activityDay">
+    <option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+  </select>
+  <input type="time" id="startTime">
+  <input type="time" id="endTime">
+  <button onclick="addActivity()">Add Activity</button>
+</section>
+
+<section>
+  <h3>Request Free Slot</h3>
+  <select id="requestDay">
+    <option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+  </select>
+  <input type="number" id="requestDuration" placeholder="Duration (hours)" min="0.1" step="0.1">
+  <button onclick="findFreeSlots()">Find Slots</button>
+  <div id="freeSlots"></div>
+</section>
+
+<section>
+  <h3>Schedule for <span id="selectedDay"></span></h3>
+  <select id="daySelector" onchange="loadDay()">
+    <option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+  </select>
+  <div id="timeline"></div>
+  <p id="freeTimeText"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

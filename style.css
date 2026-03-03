@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f3f7;
+  margin: 15px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin-right: 15px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input, select, button {
+  margin: 6px 5px 6px 0;
+  padding: 6px 8px;
+}
+
+button {
+  background-color: #28a745;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+#timeline {
+  position: relative;
+  border-left: 2px solid #666;
+  height: 600px;
+  width: 100%;
+  max-width: 350px;
+  margin-top: 15px;
+  background: #fff;
+}
+
+.block {
+  position: absolute;
+  left: 25px;
+  width: 80%;
+  border-radius: 6px;
+  padding: 6px;
+  color: white;
+  font-weight: bold;
+  box-sizing: border-box;
+  cursor: pointer;
+  user-select: none;
+  overflow-wrap: break-word;
+}
+
+.activity-block {
+  background-color: #007bff;
+}
+
+.free-block {
+  background-color: #28a745;
+  color: #fff;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+#freeSlots {
+  margin-top: 10px;
+}
+
+.freeSlotButton {
+  background-color: #17a2b8;
+  padding: 6px 12px;
+  margin: 4px 4px 4px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}
+
+.freeSlotButton:hover {
+  background-color: #117a8b;
+}
